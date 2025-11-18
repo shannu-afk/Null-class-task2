@@ -20,7 +20,7 @@ A modern, responsive React application for visualizing and comparing multiple fi
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/shannu-afk/null-class-task2
+   git clone https://github.com/shannu-afk/Null-class-task2
    cd my-app
    ```
 
